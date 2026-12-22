@@ -16,7 +16,7 @@
     },650);
   }
   function runIntro(){
-    var start=performance.now(),dur=2200,imgReady=false;
+    var start=performance.now(),dur=1600,imgReady=false;
     var hero=$('.hero__photo img');
     function ok(){imgReady=true}
     if(hero.complete)ok();else{hero.addEventListener('load',ok);hero.addEventListener('error',ok)}
