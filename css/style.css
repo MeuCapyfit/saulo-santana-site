@@ -50,7 +50,7 @@ em{font-style:normal;color:var(--az2)}
 .intro__logo{position:relative;width:min(190px,48vw)}
 .intro__logo img{width:100%;height:auto;opacity:.12;filter:grayscale(1) brightness(.8)}
 /* logo colorido revelado de baixo p/ cima conforme o progresso */
-.intro__logo i{position:absolute;inset:0;background:url(../img/logo.png) center/contain no-repeat;clip-path:inset(calc(100% - var(--p,0%)) 0 0 0);filter:drop-shadow(0 0 30px rgba(59,130,246,.35))}
+.intro__logo i{position:absolute;inset:0;background:url(../img/logo.png?v=azul) center/contain no-repeat;clip-path:inset(calc(100% - var(--p,0%)) 0 0 0);filter:drop-shadow(0 0 30px rgba(59,130,246,.35))}
 .intro__tag{font-family:var(--f-head);font-weight:700;letter-spacing:.5em;text-transform:uppercase;font-size:.8rem;color:var(--az);margin-right:-.5em;opacity:.9}
 .intro__count{position:absolute;left:20px;bottom:calc(22px + env(safe-area-inset-bottom));font-family:var(--f-head);font-weight:800;font-size:clamp(3.4rem,14vw,6rem);line-height:.8;color:var(--tx);display:flex;align-items:flex-start;gap:4px;transition:opacity .3s}
 .intro__count small{font-size:1.2rem;color:var(--az);margin-top:6px}
